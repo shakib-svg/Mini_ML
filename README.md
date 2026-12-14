@@ -1,4 +1,20 @@
-# Project Overview
+<div align="center">
+
+# 🌊 Underwater Acoustic Classification
+
+**From long underwater WAV recordings to spectrogram images, classified with gradient boosting, random forests and SVMs.**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-0D1117?style=for-the-badge)
+![LightGBM](https://img.shields.io/badge/LightGBM-0D1117?style=for-the-badge)
+![librosa](https://img.shields.io/badge/librosa-F59E0B?style=for-the-badge)
+
+</div>
+
+---
+
+## Project Overview
 
 This repository contains a complete pipeline for processing underwater acoustic recordings and classifying spectrogram images using machine learning models. The workflow includes:
 
