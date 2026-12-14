@@ -27,8 +27,8 @@ This repository contains a complete pipeline for processing underwater acoustic 
 ├── wav_to_image.py         # Script: PNG spectrogram generation
 ├── rassemblage_class.py    # Script: aggregate images by class
 ├── train_xgboost.py        # XGBoost classification script
-├── train_random_forest.py  # Random Forest classification script
-├── train_lightgbm.py       # LightGBM classification script
+├── train_Random_Forest.py  # Random Forest classification script
+├── train_LightGBM.py       # LightGBM classification script
 ├── train_linear_svc.py     # Linear SVC classification script
 └── README.md               # This documentation
 ```
@@ -40,7 +40,7 @@ This repository contains a complete pipeline for processing underwater acoustic 
 - Python 3.8+
 - Install dependencies:
   ```bash
-  pip install numpy pandas scipy matplotlib pillow librosa soundfile scikit-learn xgboost lightgbm
+  pip install -r requirements.txt
   ```
   - For GPU support in XGBoost / LightGBM, install the GPU-enabled versions.
 
@@ -104,15 +104,15 @@ python train_xgboost.py
 ```
 - GPU-enabled: sets `tree_method='gpu_hist'` & `predictor='gpu_predictor'`
 
-### Random Forest (`train_random_forest.py`)
+### Random Forest (`train_Random_Forest.py`)
 ```bash
-python train_random_forest.py
+python train_Random_Forest.py
 ```
 - Uses `RandomForestClassifier(verbose=1, n_jobs=-1)`
 
-### LightGBM (`train_lightgbm.py`)
+### LightGBM (`train_LightGBM.py`)
 ```bash
-python train_lightgbm.py
+python train_LightGBM.py
 ```
 - Logging with `verbose` in constructor and callbacks
 

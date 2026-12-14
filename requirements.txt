@@ -1,0 +1,11 @@
+numpy
+pandas
+scipy
+matplotlib
+pillow
+librosa
+soundfile
+pydub
+scikit-learn
+xgboost
+lightgbm
