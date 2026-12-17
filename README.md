@@ -154,7 +154,7 @@ Each script:
 
 ## Notes
 
-- Adjust paths at top of each script to your environment.
+- Training scripts read `final_train/train` and `final_train/test` by default; override with `--train_dir` and `--test_dir`. Adjust the paths in the other scripts to your environment.
 - For GPU training, ensure proper installation of GPU-enabled libraries.
 - Experiment with model hyperparameters for best performance.
 

@@ -4,6 +4,7 @@
 LightGBM classification with per‑iteration logging and early stopping via callbacks.
 """
 
+import argparse
 import os
 import numpy as np
 from PIL import Image
@@ -38,8 +39,11 @@ def plot_cm(cm, labels):
     plt.show()
 
 def main():
-    train_dir = '/home/shakib/Desktop/S4/machine_learning/mini_projet/biodcase_development_set/final_train/train'
-    test_dir  = '/home/shakib/Desktop/S4/machine_learning/mini_projet/biodcase_development_set/final_train/test'
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--train_dir', default='final_train/train')
+    parser.add_argument('--test_dir', default='final_train/test')
+    args = parser.parse_args()
+    train_dir, test_dir = args.train_dir, args.test_dir
 
     print("Loading training data...")
     X_train, y_train, labels = load_dataset(train_dir)

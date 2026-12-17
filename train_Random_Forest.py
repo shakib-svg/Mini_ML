@@ -8,6 +8,7 @@ Train/test directories each contain one subfolder per class.
 Outputs F2 score, classification report, and confusion matrix.
 """
 
+import argparse
 import os
 import numpy as np
 from PIL import Image
@@ -59,10 +60,11 @@ def plot_confusion_matrix(cm, labels):
     plt.show()
 
 def main():
-    # === Configure your paths ===
-    train_dir = '/home/shakib/Desktop/S4/machine_learning/mini_projet/biodcase_development_set/final_train/train'
-    test_dir  = '/home/shakib/Desktop/S4/machine_learning/mini_projet/biodcase_development_set/final_train/test'
-    # ============================
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--train_dir', default='final_train/train')
+    parser.add_argument('--test_dir', default='final_train/test')
+    args = parser.parse_args()
+    train_dir, test_dir = args.train_dir, args.test_dir
 
     # 1) Load train and test sets
     print("Loading training data from:", train_dir)

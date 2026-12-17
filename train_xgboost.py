@@ -9,6 +9,7 @@ with 100×100 PNG spectrogram images.
 Outputs F2 score, classification report, and confusion matrix.
 """
 
+import argparse
 import os
 import numpy as np
 from PIL import Image
@@ -69,8 +70,11 @@ def plot_confusion_matrix(cm, labels):
 
 def main():
     # Paths to your train/test folders
-    train_dir = '/home/shakib/Desktop/S4/machine_learning/mini_projet/biodcase_development_set/final_train/train'
-    test_dir  = '/home/shakib/Desktop/S4/machine_learning/mini_projet/biodcase_development_set/final_train/test'
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--train_dir', default='final_train/train')
+    parser.add_argument('--test_dir', default='final_train/test')
+    args = parser.parse_args()
+    train_dir, test_dir = args.train_dir, args.test_dir
 
     # 1) Load datasets
     print("Loading training data from:", train_dir)
